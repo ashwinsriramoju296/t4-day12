@@ -1,0 +1,8 @@
+Dataset: Open-Meteo Historical Weather API (ERA5 and ERA5-Land reanalysis)
+Publisher/Author: Open-Meteo.com, based on ERA5 reanalysis by the Copernicus Climate Change Service, ECMWF
+Page URL: https://open-meteo.com/en/docs/historical-weather-api
+API call: https://archive-api.open-meteo.com/v1/archive?latitude=26.2285&longitude=50.5860&start_date=2025-11-01&end_date=2025-11-30&daily=shortwave_radiation_sum,temperature_2m_max,temperature_2m_min&timezone=Asia%2FBahrain
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Attribution: Weather data by Open-Meteo.com (CC BY 4.0), based on ERA5 reanalysis by the Copernicus Climate Change Service, ECMWF.
+Sample file: manama_solar_2025-11.csv (30 real daily rows, 2025-11-01 to 2025-11-30, Manama area grid point 26.19N 50.53E)
+Simulation note: the EPC client archetype (Bahrain rooftop solar installer) and all pricing are simulated.
