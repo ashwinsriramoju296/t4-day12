@@ -1,0 +1,21 @@
+Deployment: bahrain-solar-yield
+Date: 2026-12-30
+Python: Python 3.12.3
+Tests:
+test_summary (test_demo.TestDemo.test_summary) ... ok
+test_battery_hint (test_model.TestModel.test_battery_hint) ... ok
+test_first_day_metrics (test_model.TestModel.test_first_day_metrics) ... ok
+test_load_rows (test_model.TestModel.test_load_rows) ... ok
+test_pr_effect (test_model.TestModel.test_pr_effect) ... ok
+test_summary (test_model.TestModel.test_summary) ... ok
+test_yield_scales_with_radiation (test_model.TestModel.test_yield_scales_with_radiation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+
+Data file sha256:
+226a216790008276f8a5b2c9421bea33af3a8b7b3ca808aba179f9d2b98a517e  data/manama_solar_2025-11.csv
+
+Neon: project t4-day12 (withered-fire-71772407), deployment_runs id 5 written via src/neon_sync.py
