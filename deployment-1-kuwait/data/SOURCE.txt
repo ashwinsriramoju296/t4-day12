@@ -1,0 +1,8 @@
+Dataset: Medical Appointment No Shows
+Publisher/Author: Kaggle user joniarroba (Vitoria, Brazil public appointment records, 2016)
+Page URL: https://www.kaggle.com/datasets/joniarroba/noshowappointments
+License: CC BY-NC-SA 4.0
+Rows in source file: 110,527 (KaggleV2-May-2016.csv)
+Sample file: appointments_sample.csv (first 120 real rows, header kept, no rows edited)
+Use note: prototype only. The licence is non-commercial; a production clinic would supply its own data.
+Simulation note: the client archetype (Kuwait private clinic group) and all pricing are simulated.
