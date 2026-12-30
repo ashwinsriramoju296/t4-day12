@@ -1,0 +1,9 @@
+Dataset: Open-Meteo Historical Weather API (ERA5 and ERA5-Land reanalysis)
+Publisher/Author: Open-Meteo.com, based on ERA5 reanalysis by the Copernicus Climate Change Service, ECMWF
+Page URL: https://open-meteo.com/en/docs/historical-weather-api
+API call: https://archive-api.open-meteo.com/v1/archive?latitude=43.6584&longitude=7.2159&start_date=2025-11-01&end_date=2025-11-10&hourly=cloud_cover,precipitation,wind_speed_10m,wind_gusts_10m&timezone=Europe%2FMonaco
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Attribution: Weather data by Open-Meteo.com (CC BY 4.0), based on ERA5 reanalysis by the Copernicus Climate Change Service, ECMWF.
+Sample file: nice_weather_2025-11.csv (first 120 real hourly rows of the call above, 2025-11-01T00 to 2025-11-05T23, grid point 43.69N 7.19E)
+Note: this grid point is the airport that serves Monaco (Nice Cote d'Azur). The gate is a planning proxy, not official aviation minima.
+Simulation note: the FBO / helicopter transfer client archetype and all pricing are simulated.
