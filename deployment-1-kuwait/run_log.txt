@@ -1,0 +1,22 @@
+Deployment: kuwait-clinic-noshow
+Date: 2026-12-30
+Python: Python 3.12.3
+Tests:
+test_summary (test_demo.TestDemo.test_summary) ... ok
+test_bands_partition_rows (test_score.TestScore.test_bands_partition_rows) ... ok
+test_high_band_with_reasons (test_score.TestScore.test_high_band_with_reasons) ... ok
+test_lead_days_not_negative (test_score.TestScore.test_lead_days_not_negative) ... ok
+test_load_rows (test_score.TestScore.test_load_rows) ... ok
+test_low_band (test_score.TestScore.test_low_band) ... ok
+test_medium_band (test_score.TestScore.test_medium_band) ... ok
+test_observed_no_show_count (test_score.TestScore.test_observed_no_show_count) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK
+
+Data file sha256:
+92ec00a102c98728c9e457c06b02b6b4b1b33882b43dd7a8c23d5dcb83103c79  data/appointments_sample.csv
+
+Neon: project t4-day12 (withered-fire-71772407), deployment_runs id 4 written via src/neon_sync.py
