@@ -1,0 +1,22 @@
+Deployment: monaco-heli-vfr-gate
+Date: 2026-12-30
+Python: Python 3.12.3
+Tests:
+test_summary (test_demo.TestDemo.test_summary) ... ok
+test_caution_between (test_gate.TestGate.test_caution_between) ... ok
+test_go_on_calm_clear (test_gate.TestGate.test_go_on_calm_clear) ... ok
+test_load_rows (test_gate.TestGate.test_load_rows) ... ok
+test_longest_block (test_gate.TestGate.test_longest_block) ... ok
+test_no_go_on_cloud (test_gate.TestGate.test_no_go_on_cloud) ... ok
+test_no_go_on_precip (test_gate.TestGate.test_no_go_on_precip) ... ok
+test_summary_counts (test_gate.TestGate.test_summary_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
+
+Data file sha256:
+135931288acfc7dbc6dd36b4b0f8ae4fc407a2a89cc255ba5f4429d276e52069  data/nice_weather_2025-11.csv
+
+Neon: project t4-day12 (withered-fire-71772407), deployment_runs id 6 written via src/neon_sync.py
